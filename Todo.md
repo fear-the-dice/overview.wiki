@@ -1,5 +1,13 @@
+Major enhancements and future features can be found here. Smaller changes can be found on the issues page for each part of the project (check the sidebar for link).
+
 ###DM
 * Ability to turn on or off by turn combat, which will give control to players
+* Ability to send messages to group
+* Ability to send messages to individual players that have "taken control" of a character
+
+###General
+* Group chat
+* Text log of everything that is happening
 
 ###Player
 * Ability to control of your character during turn
