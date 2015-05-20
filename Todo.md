@@ -7,7 +7,6 @@
         * User will click the 'hit' button on the target
         * User will enter attack role value
         * If attack is higher than AC of target then user enters damage 
-    * Ability to end turn and pass to next player
 
 ###Maps
 * Add a map on screen to display when not in combat
