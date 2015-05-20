@@ -8,10 +8,11 @@
         * User will enter attack role value
         * If attack is higher than AC of target then user enters damage 
 
-###Maps
+~~###Maps
 * Add a map on screen to display when not in combat
 * add a 'fog of war' overlay on the map to hide undiscovered areas
-* Allow DM to toggle on / off 'fog of war' to show more or less of the map
+* Allow DM to toggle on / off 'fog of war' to show more or less of the map~~
+**This doesn't add to turn by turn combat, lets not include it in this project**
 
 ###API
 * Build a real API server
